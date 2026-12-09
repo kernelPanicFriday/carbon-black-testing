@@ -1,19 +1,16 @@
 <html>
 <head>
-<title>App Control PoC</title>
-
-<HTA:APPLICATION
-    ID="AppControlTest"
-    APPLICATIONNAME="AppControlPoC"
-/>
-
-<script language="JScript">
-        alert("CBAC is booboo, JS executed!");
-</script>
-
+<title>App Control Test</title>
+<HTA:APPLICATION ID="test" />
 </head>
+
 <body>
-<h2>App Control PoC</h2>
-<p>If you see the alert, JavaScript executed through mshta.exe.</p>
+<h1>App Control PoC Successful!</h1>
+<p>HTML content loaded through mshta.exe.</p>
+
+<button onclick="alert('JavaScript executed successfully!')">
+    Test JavaScript
+</button>
+
 </body>
 </html>
